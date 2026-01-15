@@ -1,0 +1,214 @@
+/* ======== ESTILOS GENERALES ======== */
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #eef2f7;
+  color: #ffffff;
+  background-image: linear-gradient(
+  rgba(0, 0, 0, 0.7),
+  rgba(0, 0, 0, 0.7)),
+  url(ciberseguridad.jpg);
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  padding: 1px 0;
+}
+
+header {
+  border: 1px solid #ff0000;
+  color: rgb(255, 0, 0);
+  text-align: center;
+  padding: 2rem;
+  background-color: transparent rgba(0,0,0,0.5);
+}
+
+header p {
+  color: #ffffff;
+  font-size: 1.1rem;
+}
+
+h2 {
+  color: #ff0000;
+}
+
+.contenido p {
+  color: #fff;
+}
+
+/* ======== INTRODUCCIÓN ======== */
+.introduccion {
+  padding: 1rem 2rem;
+  border-radius: 10px;
+  background-color: transparent rgba(0,0,0,0.5);
+  border: 1px solid #ff0000;
+}
+
+/* ======== GALERÍA ======== */
+.galeria {
+  text-align: center;
+  margin: 3rem 0;
+}
+
+.grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  padding: 1rem;
+}
+
+.grid img {
+  width: 350px;            
+  height: 220px;          
+  object-fit: cover;         
+  border-radius: 12px;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+  transition: transform 0.3s, box-shadow 0.3s;
+  border: 4px solid #ff0000;
+}
+
+
+.grid img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* ======== LIGHTBOX ======== */
+.lightbox {
+  display: none;
+  position: fixed;
+  z-index: 100;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.85);
+  text-align: center;
+  padding: 60px 20px;
+  overflow-y: auto; 
+  box-sizing: border-box;
+}
+
+
+.lightbox img, .lightbox video {
+  width: 70%;
+  max-width: 900px;
+  border-radius: 10px;
+  box-shadow: 0 0 25px rgba(255,255,255,0.3);
+}
+
+
+/* ======== Abre las imagenes  ======== */
+
+.lightbox:target {
+  display: block;
+}
+
+.lightbox p {
+  color: #fff;
+  font-size: 1.1rem;
+  margin-top: 1rem;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.6;
+}
+
+/* ======== "X en las imagenes" ======== */
+.close {
+  position: absolute;
+  top: 25px;
+  right: 45px;
+  font-size: 40px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.close:hover {
+  color: #ff3333;
+}
+
+/* ======== LISTAS ======== */
+.recursos {
+  
+  padding: 2rem;
+  border-radius: 10px;
+  background-color: transparent rgba(0,0,0,0.5);
+  border: 1px solid #ff0000;
+}
+
+.recursos h3 {
+  color: #00ff40;
+  margin-top: 1.5rem;
+}
+
+ul {
+  list-style-type: square;
+  padding-left: 2rem;
+}
+
+ol {
+  padding-left: 2rem;
+}
+
+li {
+  margin: 0.5rem 0;
+  line-height: 1.5;
+}
+
+.recursos {
+  padding: 30px;
+}
+
+.titulo {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.contenedores {
+  display: flex;
+  gap: 15px;
+ 
+}
+
+.contenedor {
+  flex: 1;
+  background-color: transparent rgba(0,0,0,0.5);
+  padding: 30px;
+  border: 1px solid #ff0000;
+  text-align: left;
+  border-radius: 8px;
+}
+
+
+/* ======== FOOTER ======== */
+footer {
+  border: 1px solid #ff0000;
+  background-color: transparent rgba(0,0,0,0.5);
+  color: rgb(255, 0, 0);
+  text-align: center;
+  padding: 1rem;
+}
+
+/* ======== RESPONSIVE ======== */
+@media (max-width: 768px) {
+  .grid img {
+    width: 90%;
+  }
+  .lightbox img, .lightbox video {
+    width: 90%;
+  }
+
+  .contenedores {
+    flex-direction: column;
+  }
+
+  .contenedor {
+    margin-bottom: 20px;
+  }
+}

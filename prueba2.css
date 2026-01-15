@@ -1,0 +1,228 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #afcbe7;
+    color: #333;
+    margin: 0;
+    padding: 0;  
+}
+
+.intro {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    border-radius: 0px;
+}
+
+/* Sección de amenazas: tres columnas */
+.amenazas {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 15px;
+    margin: 2rem auto;
+}
+
+.amenazas article {
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    width: 430px;
+    padding: 1rem;
+    text-align: center;
+}
+
+.amenazas h3 {
+    color: #003366;
+
+}
+
+.amenazas p {
+    text-align: justify;
+    display: flex;
+    flex-direction: column;
+    align-items: center;   
+}
+
+.amenazas img {
+    width: 100%;
+    margin-top: 1rem;
+}
+
+/*mOVIMIENTO mOUSE*/
+.amenazas article:hover {
+   transform: scale(1.08);
+   background-color: #f0debc;
+}
+
+.rectangular1 {
+    border: 8px solid rgb(219, 52, 52);
+
+}
+
+.ovalada {
+    width: 400px;
+    height: 265px;
+    border-radius: 50% 50%;
+}
+
+.borde {
+    border-radius: 10px;
+}
+
+/* ====== SECCIÓN TABLA DE AMENAZAS ====== */
+.tabla-amenazas {
+    max-width: 2000px;
+    background: #f5f8ff;
+    padding: 2rem;
+    border-radius: 10px;
+    overflow-x: auto; 
+}
+
+.tabla-amenazas h2 {
+    color: #675eb3;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.tabla-amenazas p {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 0.9rem;
+    text-align: center;
+    font-size: 0.95rem;
+}
+
+th {
+    background-color: #003366;
+    color: white;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+tr:nth-child(even) {
+    background-color: #f4f6fa;
+}
+
+tr:hover {
+    background-color: #e2ecff;
+    transition: 0.3s;
+}
+
+/* ====== COLORES DE RIESGO ====== */
+td[data-riesgo="Crítico"] {
+    background-color: #7b0000;
+    color: white;
+    font-weight: bold;
+}
+
+td[data-riesgo="Alto"] {
+    background-color: #cc0000;
+    color: white;
+    font-weight: bold;
+}
+
+td[data-riesgo="Medio"] {
+    background-color: #ffcc00;
+    color: #333;
+    font-weight: bold;
+}
+
+td[data-riesgo="Bajo"] {
+    background-color: #00b300;
+    color: white;
+    font-weight: bold;
+}
+
+/* Footer */
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+  
+    
+}
+
+/* ===== RESPONSIVE DESIGN PARA PANTALLAS PEQUEÑAS ===== */
+@media (max-width: 768px) {
+
+  /* Encabezado más compacto */
+  .intro {
+    padding: 1rem;
+    font-size: 0.95rem;
+    text-align: center;
+  }
+
+  /* Sección de tarjetas en columna */
+  .amenazas {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 1rem;
+  }
+
+  .amenazas article {
+    width: 90%;
+    padding: 1rem;
+    min-width: 250px; /* ✅ Evita que se achiquen demasiado */
+  }
+
+  .amenazas p {
+    text-align: justify;
+  }
+
+  .amenazas img {
+    width: 100%;
+    height: auto;
+    max-height: 200px;
+    object-fit: contain;
+  }
+
+  /* Tabla adaptable */
+  .tabla-amenazas {
+    padding: 1rem;
+    overflow-x: auto;
+  }
+
+  table {
+    min-width: 600px; /* permite scroll horizontal si es muy ancha */
+    font-size: 0.85rem;
+  }
+
+  th, td {
+    padding: 0.6rem;
+    word-break: break-word;
+  }
+
+  /* Footer compacto */
+  footer {
+    padding: 1rem;
+    font-size: 0.9rem;
+    text-align: center;
+  }
+
+}
+
+
+
+
